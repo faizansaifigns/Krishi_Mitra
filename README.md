@@ -96,5 +96,5 @@ Special thanks to:
 ---
 
 ## Author ✍️
-- **Kishan Maurya**
- GitHub: [@KISHAN840](https://github.com/KISHAN840)
+- **Faizan Saifi**
+ GitHub: [FaizanSaifi]([https://github.com/KISHAN840](https://github.com/faizansaifigns))
